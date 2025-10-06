@@ -1,0 +1,222 @@
+/* Container principal */
+.home-container {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #1e1e1e;
+}
+
+/* En-tête */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background-color: #fff;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.site-logo {
+  height: 45px;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #1e1e1e;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #007bff;
+}
+
+/* Barre de recherche */
+.search-form {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  margin-right: 40px;
+}
+
+.search-input {
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  border-radius: 20px 0 0 20px;
+  outline: none;
+  width: 160px;
+  font-size: 14px;
+}
+
+.search-btn {
+  padding: 8px 14px;
+  border: 1px solid #007bff;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  border-radius: 0 20px 20px 0;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Section principale */
+.main-content {
+  flex: 1;
+  padding: 80px 60px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.main-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.main-content p {
+  font-size: 1.1rem;
+  margin-bottom: 35px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Appel à l'action */
+.inline-cta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.inline-cta span {
+  font-size: 1rem;
+  color: #333;
+}
+
+.start-button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.start-button:hover {
+  background-color: #0056b3;
+}
+
+/* Section Aperçu du Cours */
+/* Conteneur global pour aligner les deux sections sur la même ligne */
+.overview-table-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px; /* Augmente l'écart entre les sections */
+  margin: 40px auto; /* Ajoute de l'espace autour du conteneur */
+  max-width: 1200px;
+}
+
+/* Style de la section Aperçu du Cours */
+.overview-section {
+  width: 48%;
+  background: linear-gradient(145deg, #f3f4f7, #e8eef3);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.overview-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.overview-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.overview-section p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Style de la section Table des Matières */
+.table-of-contents-section {
+  width: 48%;
+  background: linear-gradient(145deg, #f3f4f7, #e8eef3);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.table-of-contents-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.table-of-contents-section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.table-of-contents-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.table-of-contents-section li {
+  margin: 15px 0;
+  font-size: 1.1rem;
+  font-weight: 400;
+  position: relative;
+}
+
+.table-of-contents-section li::before {
+  content: "-";
+  position: absolute;
+  left: -20px;
+  color: #3498db;
+  font-size: 1.5rem;
+}
+
+
+
+/* Footer */
+.footer {
+  text-align: center;
+  background-color: #f8f9fa;
+  color: #555;
+  padding: 20px;
+  font-size: 14px;
+  border-top: 1px solid #e5e5e5;
+}
